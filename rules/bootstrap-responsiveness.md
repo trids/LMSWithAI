@@ -1,0 +1,12 @@
+# Bootstrap Responsiveness
+
+Use Bootstrap 5.3 to make every new website page, form, image, and video responsive, including components added to existing pages. Build for the smallest viewport first and enhance the layout at wider Bootstrap breakpoints.
+
+Use the frontend's shared Bootstrap setup. If Bootstrap is missing, add it as a frontend npm dependency and reuse a single stylesheet import for the UI that uses it. Keep the viewport meta tag in the app's HTML entry point.
+
+- **Pages.** Use a Bootstrap `.container` or `.container-fluid` with `.row` and responsive columns where content needs a grid. For example, `col-12 col-md-6` gives each column the full width on small screens and half the width from the `md` breakpoint. Keep navigation usable at every width and avoid fixed widths that cause page overflow. [Bootstrap grid](https://getbootstrap.com/docs/5.3/layout/grid/)
+- **Forms.** Stack fields by default and use responsive grid columns and gutters where fields can sit side by side. Use Bootstrap form classes such as `.form-control`, `.form-select`, and `.form-check` for the appropriate controls. Keep labels, validation messages, and submit actions readable and reachable by keyboard. [Bootstrap form layout](https://getbootstrap.com/docs/5.3/forms/layout/)
+- **Images.** Apply `.img-fluid` to the `<img>` element, including when it is inside `<picture>`, so it scales within its container and maintains its aspect ratio. Give meaningful images descriptive `alt` text and decorative images `alt=""`. [Bootstrap responsive images](https://getbootstrap.com/docs/5.3/content/images/)
+- **Videos.** Use `.ratio` with a class that matches the player's aspect ratio, such as `.ratio-16x9`, and place the embedded player directly inside the wrapper. For native `<video>` elements that use the source's intrinsic ratio, use `.w-100` and `.h-auto`. Provide an accessible title for iframe embeds and captions for prerecorded videos with audio. [Bootstrap ratio helper](https://getbootstrap.com/docs/5.3/helpers/ratio/), [Bootstrap sizing utilities](https://getbootstrap.com/docs/5.3/utilities/sizing/)
+
+Before merging, check the affected UI in a browser at viewport widths of **320 px, 768 px, and 1440 px**. Confirm that the page has no horizontal scrolling, form fields and media controls are visible and operable, images and videos keep their intended proportions, and interactive elements work with the keyboard.

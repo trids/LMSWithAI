@@ -1,0 +1,80 @@
+@import '@fontsource-variable/newsreader/standard.css';
+@import '@fontsource-variable/newsreader/standard-italic.css';
+@import '@fontsource/courier-prime/latin-400.css';
+@import '@fontsource/courier-prime/latin-700.css';
+@import '@fontsource-variable/noto-sans-bengali/wght.css';
+@import '@fontsource-variable/noto-sans-devanagari/wght.css';
+@import '@fontsource-variable/noto-sans-kannada/wght.css';
+@import '@fontsource-variable/noto-sans-tamil/wght.css';
+
+:root {
+  font-family: 'Courier Prime', 'Courier New', monospace;
+  color: #141c2b;
+  background: #efe9dd;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  --paper: #efe9dd;
+  --paper-deep: #e5ded0;
+  --ink: #141c2b;
+  --secondary-ink: #4a5364;
+  --muted-ink: #767e8c;
+  --blue: #2c4a8f;
+  --line: rgb(20 28 43 / 16%);
+  --control-line: rgb(20 28 43 / 55%);
+  --error: #8b352b;
+  --display: 'Newsreader Variable', Georgia, serif;
+  --gutter: clamp(1.125rem, 6.3vw, 6.5rem);
+  --nav-height: 58px;
+  scroll-padding-top: var(--nav-height);
+}
+
+:root:lang(bn) { --script-font: 'Noto Sans Bengali Variable'; }
+:root:lang(hi) { --script-font: 'Noto Sans Devanagari Variable'; }
+:root:lang(kn) { --script-font: 'Noto Sans Kannada Variable'; }
+:root:lang(ta) { --script-font: 'Noto Sans Tamil Variable'; }
+
+:root:not(:lang(en)) {
+  font-family: 'Courier Prime', var(--script-font), sans-serif;
+  --display: 'Newsreader Variable', var(--script-font), Georgia, serif;
+}
+
+:root:not(:lang(en)) :is(h1, h2, h3) {
+  line-height: 1.24;
+  overflow-wrap: anywhere;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding-top: var(--nav-height);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+
+h1 em, h2 em { color: var(--blue); font-weight: inherit; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+button { color: inherit; cursor: pointer; }
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+
+[tabindex='-1']:focus { outline: none; }
+
+::selection { color: var(--ink); background: #d3cabc; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth; }
+}

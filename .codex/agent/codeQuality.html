@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Code quality report</title>
+    <style>
+      body { margin: 0; background: #f1f5f9; color: #17212b; font: 1rem/1.5 system-ui, sans-serif; }
+      main { box-sizing: border-box; max-width: 64rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3rem); }
+      section { margin-block: 1rem; padding: 1rem; border-radius: .5rem; background: #fff; }
+      section h2 { margin-top: 0; }
+      pre, code { overflow-wrap: anywhere; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Code quality report</h1>
+      <p><strong>All lint checks passed</strong></p>
+      <p>Ran <time datetime="2026-12-11T11:23:23.174Z">2026-12-11T11:23:23.174Z</time> with <code>npm --prefix lms-frontend run quality</code>.</p>
+      <section>
+        <h2>JavaScript and JSX · Pass</h2>
+        <p>71 files · oxlint 1.97.0</p>
+        <pre>No lint findings.</pre>
+      </section>
+      <section>
+        <h2>CSS · Pass</h2>
+        <p>9 stylesheets · stylelint 17.16.0</p>
+        <pre>No lint findings.</pre>
+      </section>
+      <section>
+        <h2>HTML · Pass</h2>
+        <p>3 HTML files · html-validate 10.17.1</p>
+        <pre>No lint findings.</pre>
+      </section>
+      <p>Additional checks for other file types are recorded in <a href="../../codeReview.html">codeReview.html</a> when applicable.</p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,3 @@
+[agents.quality_checker]
+description = "Quality checker for new or changed website pages and project code."
+config_file = "agent/quality_checker.toml"

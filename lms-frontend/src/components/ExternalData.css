@@ -1,0 +1,57 @@
+.external-data .section-intro h2 em { display: inline; }
+
+.external-data-panel {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--line);
+}
+
+.external-data-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.8rem;
+  color: var(--secondary-ink);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.external-data-scroll-hint { display: none; }
+
+.external-data-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+}
+
+.external-data-table {
+  inline-size: 100%;
+  min-inline-size: 48rem;
+  border-collapse: collapse;
+  background: var(--paper);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.external-data-table :is(th, td) {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.external-data-table thead th {
+  color: var(--secondary-ink);
+  background: var(--paper-deep);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.external-data-table tbody tr:last-child > * { border-bottom: 0; }
+
+@media (max-width: 55rem) {
+  .external-data-scroll-hint { display: block; }
+}

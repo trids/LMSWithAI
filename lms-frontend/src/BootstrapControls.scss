@@ -1,0 +1,44 @@
+@import 'bootstrap/scss/functions';
+@import 'bootstrap/scss/variables';
+@import 'bootstrap/scss/variables-dark';
+@import 'bootstrap/scss/maps';
+@import 'bootstrap/scss/mixins';
+
+// Scope Bootstrap to the controls that use it.
+.nav-language {
+  $form-select-color: var(--ink);
+  $form-select-bg: var(--paper);
+  $form-select-border-color: var(--control-line);
+  $form-select-border-radius: 0;
+  $form-select-focus-border-color: var(--blue);
+  $form-select-focus-box-shadow: none;
+
+  @import 'bootstrap/scss/forms/form-select';
+}
+
+.lms-chat {
+  $input-bg: var(--paper);
+  $input-color: var(--ink);
+  $input-border-color: var(--control-line);
+  $input-border-radius: 0;
+  $input-focus-bg: var(--paper);
+  $input-focus-color: var(--ink);
+  $input-focus-border-color: var(--blue);
+  $input-focus-box-shadow: none;
+
+  @import 'bootstrap/scss/forms/form-control';
+
+  .row {
+    @include make-row(.75rem);
+    --bs-gutter-y: .5rem;
+
+    > * { @include make-col-ready(); }
+  }
+
+  .col-12 { @include make-col(12); }
+
+  @include media-breakpoint-up(sm) {
+    .col-sm { @include make-col(); }
+    .col-sm-auto { @include make-col-auto(); }
+  }
+}

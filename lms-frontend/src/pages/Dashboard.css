@@ -1,0 +1,142 @@
+.dashboard-intro {
+  padding-block: clamp(2.5rem, 6vw, 6rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-deep);
+}
+
+.dashboard-intro-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.26fr);
+  align-items: end;
+  gap: clamp(1.5rem, 5vw, 5rem);
+}
+
+.dashboard-intro h1 {
+  margin-block: 0.65rem 1rem;
+  font-size: clamp(2.85rem, 7vw, 6.8rem);
+  overflow-wrap: anywhere;
+}
+
+.dashboard-intro p:not(.eyebrow) { color: var(--secondary-ink); }
+
+.dashboard-total {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--blue);
+  background: var(--paper);
+}
+
+.dashboard-total strong {
+  font-family: var(--display);
+  font-size: clamp(2.6rem, 5vw, 4.75rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-main { padding-block: clamp(1.75rem, 5vw, 4.5rem); }
+.dashboard-status { margin-bottom: 1rem; color: var(--secondary-ink); }
+
+.dashboard-announcement {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.dashboard-announcement:focus {
+  position: static;
+  inline-size: auto;
+  block-size: auto;
+  overflow: visible;
+  clip-path: none;
+  margin-bottom: 1rem;
+  white-space: normal;
+}
+
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(0.85rem, 2.4vw, 2.2rem);
+}
+
+.registration-chart {
+  --chart-ink: var(--blue);
+  min-inline-size: 0;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--chart-ink);
+  background: #f7f2e8;
+}
+
+.registration-chart-location { --chart-ink: #22695d; }
+.registration-chart h2 { font-size: clamp(1.95rem, 3.1vw, 2.75rem); }
+.chart-empty { margin-top: 0.8rem; color: var(--secondary-ink); }
+
+.chart-leaders {
+  margin-block: 1rem 1.15rem;
+  padding: 0.6rem 0.85rem;
+  border-inline-start: 3px solid var(--chart-ink);
+  background: var(--paper);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.chart-leaders strong, .chart-leaders summary { color: var(--chart-ink); }
+.chart-leaders p { margin-top: 0.6rem; }
+.registration-chart summary { cursor: pointer; }
+.chart-label { overflow-wrap: anywhere; white-space: break-spaces; }
+
+.chart-bars {
+  display: grid;
+  gap: 0.9rem;
+  padding: 0;
+  list-style: none;
+}
+
+.chart-bar-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.3rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.chart-value { flex: none; color: var(--chart-ink); }
+.chart-track { block-size: 10px; background: var(--paper-deep); }
+.chart-fill { min-inline-size: 2px; inline-size: var(--bar-size); block-size: 100%; background: var(--chart-ink); }
+
+.chart-pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.15rem;
+  font-size: 0.875rem;
+}
+
+.chart-pagination .button { min-inline-size: 44px; justify-content: center; padding-inline: 0.5rem; }
+.chart-pagination [aria-disabled='true'] { color: var(--secondary-ink); border-color: var(--line); cursor: default; }
+
+.chart-table { margin-top: 1.2rem; border-top: 1px solid var(--line); }
+.chart-table summary { padding-top: 0.7rem; color: var(--chart-ink); font-size: 0.875rem; font-weight: 700; }
+.chart-table-scroll { max-block-size: 20rem; overflow: auto; margin-top: 0.75rem; }
+.chart-table table { inline-size: 100%; border-collapse: collapse; font-size: 0.875rem; line-height: 1.5; }
+.chart-table :is(th, td) { padding: 0.6rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+.chart-table th { text-align: start; }
+.chart-table td, .chart-table thead th:last-child { text-align: end; }
+.chart-table-highest { display: block; color: var(--chart-ink); font-size: 0.75rem; }
+
+@media (max-width: 900px) {
+  .dashboard-charts { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .dashboard-intro-inner { grid-template-columns: minmax(0, 1fr); }
+  .dashboard-total { justify-self: start; min-inline-size: 10rem; }
+}
